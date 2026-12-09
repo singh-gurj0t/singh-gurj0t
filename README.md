@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Gurjot Singh, Founder and CEO of MysticByte Studios" width="100%"/>
+  <img src="assets/header.jpg" alt="Gurjot Singh, Founder and CEO of MysticByte Studios" width="100%"/>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@ I build games and the products around them, from Unity and Unreal Engine games t
 
 ### <img src="assets/icons/night-shift-tapri.png" width="32" height="32" align="absmiddle" alt="Night Shift Tapri icon"/> Night Shift Tapri
 
-<a href="https://play.google.com/store/apps/details?id=com.mysticbytestudios.nightshifttapri"><img src="assets/night-shift-tapri.jpg" alt="Night Shift Tapri: the chai-wallah and his ghost customers at the stall" width="100%"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.mysticbytestudios.nightshifttapri"><img src="assets/night-shift-tapri-hero.jpg" alt="Night Shift Tapri: the chai-wallah and his ghost customers at the stall" width="100%"/></a>
 
 **A co-op cooking game for 1 to 4 players.** Run a roadside chai stall after midnight, when the only customers are ghosts from Indian folklore. Every ghost plays by its own rule. Brew chai, fry samosas, keep one lamp lit for eight nights, and the stall is yours.
 
