@@ -100,8 +100,8 @@ I build games and the products around them, from Unity and Unreal Engine games t
     <td width="50%" valign="top">
       <a href="https://play.google.com/store/apps/details?id=com.gruffl"><img src="assets/gruffl.jpg" alt="Gruffl banner" width="100%"/></a>
       <h3>🐉 Gruffl</h3>
-      MysticByte's gaming hub: esports matches and tournaments, curated gaming news, built-in mini-games and GRUFFL Coins for playing every day.<br/><br/>
-      <code>Kotlin</code> <code>Jetpack Compose</code> <code>Flutter</code> <code>SwiftUI</code> <code>Supabase</code> · ⭐ 5.0<br/><br/>
+      MysticByte's gaming hub and community: esports, gaming news, built-in mini-games, a feed with friends and direct messages, and GRUFFL Coins from daily rewards and achievements.<br/><br/>
+      <code>Flutter</code> <code>Dart</code> <code>Supabase</code> <code>Firebase</code> · Android and iOS · ⭐ 5.0<br/><br/>
       <a href="https://play.google.com/store/apps/details?id=com.gruffl"><b>Google Play</b></a> ·
       <a href="https://mysticbytestudios.in/app/gruffl"><b>App page</b></a>
     </td>
