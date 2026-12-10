@@ -136,7 +136,7 @@ I build games and the products around them, from Unity and Unreal Engine games t
     <td width="50%" valign="top">
       <a href="https://mysticbytestudios.in"><img src="assets/mysticbyte-studios.jpg" alt="MysticByte Studios logo" width="100%"/></a>
       <h3><img src="assets/icons/mysticbyte-studios.png" width="32" height="32" align="absmiddle" alt="MysticByte Studios icon"/> MysticByte Studios</h3>
-      The studio's home: 60+ free browser games, downloads of our own titles, a game-key store and the Newswire blog.<br/><br/>
+      The studio's home for our own games: downloads, browser versions and the Newswire blog. A React + Vite + Supabase PWA with Google and GitHub sign-in.<br/><br/>
       <code>React</code> <code>Vite</code> <code>Supabase</code> <code>Cloudflare</code><br/><br/>
       <a href="https://mysticbytestudios.in"><b>mysticbytestudios.in</b></a>
     </td>
